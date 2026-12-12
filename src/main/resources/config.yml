@@ -1,0 +1,6 @@
+min-attack-interval-ms: 150
+max-violations: 5
+punishment-command: "kick %player% ElytraTarget tespit edildi!"
+messages:
+  alert: "&8[&cAntiElytra&8] &f%player% &7supheli islem: &e%reason% &8(&c%vl%&8)"
+  
